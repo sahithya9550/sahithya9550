@@ -1,15 +1,19 @@
-# 👋 Hi, I'm Sahithya Mannaru!
+# Hi, I’m Sahithya Mannaru
 
-👩🏻‍💻 AI/ML Data Scientist focused on building intelligent applications with LLMs, NLP, RAG pipelines, and cloud-native AI systems
-👩🏻‍🎓 Master's in Computer Science from Stevens Institute of Technology
-🤖 Passionate about Generative AI, Large Language Models, Machine Learning, and Data Science
-☁️ Experienced with AWS, data engineering, big data pipelines, and production-grade AI applications
-🌱 Currently learning and building more in AI agents, LLM evaluation, RAG optimization, and MLOps
-💭 Sharing my journey in AI/ML, data science, and software development through projects
+I’m an **AI/ML Data Scientist** with a background in data engineering. I build applications with Python, LLMs, and retrieval-augmented generation, and I’m interested in how to evaluate AI outputs before people rely on them.
 
----
+I earned my master’s in computer science from Stevens Institute of Technology.
 
-## 💻 Tech Stack
+## Featured projects
+
+| Project | What it does |
+| --- | --- |
+| **[AI TrustLens](https://github.com/sahithya9550/ai-trustlens)** | Reviews AI-generated answers for missing evidence, strong claims, and topics that need a closer look. [Watch the demo](https://youtu.be/eOTeCrfUjiM). |
+| **[AutoMind](https://github.com/sahithya9550/automind-ai-diagnostics)** | Explores how machine learning can detect anomalies in simulated vehicle telemetry. |
+| **[MedAgent](https://github.com/sahithya9550/medagent-ai-clinical-copilot)** | Prototypes a Streamlit interface for asking questions about clinical documents. |
+| **RankSphere** | An education project focused on assessments, rankings, and student performance. |
+
+## Tech stack
 
 **AI / ML / LLMs**
 OpenAI GPT · LangChain · HuggingFace Transformers · Llama · Falcon · FAISS · RAG Pipelines · Prompt Engineering · NLP · MLOps
@@ -32,9 +36,7 @@ Airflow · Docker · Kubernetes · Jenkins · GitLab · Informatica ETL · Ansib
 **Visualization & Analytics**
 Tableau · Power BI · Matplotlib · Seaborn · Excel
 
----
-
-## 🚀 AI/ML Projects
+## More project work
 
 ### 🧠 PitchDeck — LLM Investment Research Platform
 
@@ -60,45 +62,6 @@ Developed a CNN-based fashion recommendation system that analyzes user preferenc
 
 Created an analytics and forecasting solution with Power BI to support inventory optimization and data-driven business decisions.
 
----
+## Connect
 
-## 🌟 Featured Repositories
-
-A few projects that reflect my work in AI/ML, data science, LLMs, and intelligent applications:
-
-### 🧠 AI TrustLens
-
-An AI evaluation tool focused on trust, confidence, risk, and evidence-checking for AI-generated responses.
-
-### 📚 RankSphere
-
-An AI-powered learning and test platform with student analytics, ranking, performance tracking, and intelligent test creation.
-
-### 🩺 MedAgent
-
-An AI clinical copilot designed to support lab analysis, drug information, medical record understanding, and healthcare decision support.
-
-### 🚗 AutoMind
-
-An AI-powered automotive diagnostics assistant using anomaly detection, intelligent recommendations, and predictive insights.
-
----
-
-## 📌 What I'm Interested In
-
-* Generative AI applications
-* Large Language Models
-* Retrieval-Augmented Generation
-* AI agents and automation
-* NLP and text analytics
-* MLOps and model deployment
-* Cloud-based AI platforms
-* Data science and analytics
-* Scalable data pipelines
-
----
-
-## 📫 Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/sahithyam)
-Email: [sahithya.mannu@gmail.com](mailto:sahithya.mannu@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sahithyam) · [Email](mailto:sahithya.mannu@gmail.com)
