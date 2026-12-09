@@ -8,9 +8,12 @@ I earned my master’s in computer science from Stevens Institute of Technology.
 
 | Project | What it does |
 | --- | --- |
-| **[AI TrustLens](https://github.com/sahithya9550/ai-trustlens)** | Reviews AI-generated answers for missing evidence, strong claims, and topics that need a closer look. [Watch the demo](https://youtu.be/eOTeCrfUjiM). |
+| **[AI TrustLens](https://github.com/sahithya9550/ai-trustlens)** | Reviews AI-generated answers for missing evidence, strong claims, and topics that need a closer look. [Try the live demo](https://sahithya-ai-trustlens.onrender.com/) · [Watch the walkthrough](https://youtu.be/eOTeCrfUjiM). |
 | **[AutoMind](https://github.com/sahithya9550/automind-ai-diagnostics)** | Explores how machine learning can detect anomalies in simulated vehicle telemetry. |
 | **[MedAgent](https://github.com/sahithya9550/medagent-ai-clinical-copilot)** | Prototypes a Streamlit interface for asking questions about clinical documents. |
+| **[R-IIT Bharat Mentors](https://github.com/sahithya9550/coaching-platform)** | JEE and NEET coaching and practice platform. [Live website](https://riit-bharat-mentors-uu3f.onrender.com/) · [Student studio](https://riit-bharat-mentors-uu3f.onrender.com/learn). |
+| **[ExamCraft](https://github.com/sahithya9550/examcraft-streamlit)** | Builds practice papers and tracks timed attempts locally. |
+| **[Olympiad Bulk Downloader](https://github.com/sahithya9550/olympiad_downloader_app)** | Organizes links from an Excel workbook and bundles the selected files. |
 | **RankSphere** | An education project focused on assessments, rankings, and student performance. |
 
 ## Tech stack
