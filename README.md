@@ -8,13 +8,20 @@ I build tools that turn data into something people can use and check. My project
 
 | Project | What to try | Open |
 | --- | --- | --- |
-| **AI TrustLens** | Compare risk signals in two AI-generated answers. | [Live demo](https://sahithya-ai-trustlens.onrender.com/) · [Code](https://github.com/sahithya9550/ai-trustlens) · [Video](https://youtu.be/eOTeCrfUjiM) |
+| **AI TrustLens** | Compare risk signals in two AI-generated answers. | [Live demo](https://sahithya-ai-trustlens.onrender.com/) · [Code](https://github.com/sahithya9550/ai-trustlens) |
 | **AutoMind** | Inject a fault and inspect the resulting telemetry and anomalies. | [Live demo](https://sahithya-automind.onrender.com/) · [Code](https://github.com/sahithya9550/automind-ai-diagnostics) |
 | **MedAgent** | Search a fictional chart and review a structured note outline. | [Live demo](https://sahithya-medagent.onrender.com/) · [Code](https://github.com/sahithya9550/medagent-ai-clinical-copilot) |
 | **RankSphere** | Take a five-question practice set that adapts after each response. | [Live demo](https://sahithya-ranksphere.onrender.com/) |
 | **Rayudu ExamCraft** | Start a JEE sample exam, submit it, and inspect your results. | [Live demo](https://sahithya-examcraft.onrender.com/) · [Code](https://github.com/sahithya9550/examcraft-streamlit) |
 | **Olympiad Bulk Downloader** | Filter a sample workbook and download an organized ZIP. | [Live demo](https://sahithya-olympiad-downloader.onrender.com/) · [Code](https://github.com/sahithya9550/olympiad_downloader_app) |
 | **R-IIT Bharat Mentors** | Explore coaching programs and open the student studio. | [Live site](https://riit-bharat-mentors-uu3f.onrender.com/) · [Student studio](https://riit-bharat-mentors-uu3f.onrender.com/learn) · [Code](https://github.com/sahithya9550/coaching-platform) |
+
+## Companion tools
+
+| Tool | What to try |
+| --- | --- |
+| [Answer Diff](https://sahithya-ai-trustlens.onrender.com/compare) | Compare the risk signals in two versions of an AI answer. |
+| [Archive Inspector](https://sahithya-olympiad-downloader.onrender.com/?tool=archive-inspector) | Check a ZIP's inventory and fingerprint before sharing it. |
 
 A hosted project may take a moment to open after it has been idle.
 
