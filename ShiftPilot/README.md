@@ -1,12 +1,12 @@
 # Databricks runtime upgrade checklist
 
-**[Try ShiftPilot AI](https://sahithya-shiftpilot-ai.onrender.com/) · [See the row-count trap](https://sahithya-shiftpilot-ai.onrender.com/?view=compare&case=1) · [Analyze a job locally](https://sahithya-shiftpilot-ai.onrender.com/analyze.html) · [Spark case studies](https://sahithya-shiftpilot-ai.onrender.com/?view=studies) · [Feedback](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose)**
+**[Try ShiftPilot AI](https://shiftpilot-ai-fsaa.onrender.com/) · [See the row-count trap](https://shiftpilot-ai-fsaa.onrender.com/?view=compare&case=1) · [Analyze a job locally](https://shiftpilot-ai-fsaa.onrender.com/analyze.html) · [Spark case studies](https://shiftpilot-ai-fsaa.onrender.com/?view=studies) · [Feedback](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose)**
 
 A team can get the same row count after a migration and still ship the wrong numbers. The interactive sample shows two orders before and after an upgrade. Both rows survive, but order 2 changes from $142 to $140.
 
 ## One-minute exercise
 
-1. [Compare runtime images](https://sahithya-shiftpilot-ai.onrender.com/?target=16.4). Switch between the two 16.4 cards. The Scala 2.13 image adds a conflict for a library built against 2.12.
+1. [Compare runtime images](https://shiftpilot-ai-fsaa.onrender.com/?target=16.4). Switch between the two 16.4 cards. The Scala 2.13 image adds a conflict for a library built against 2.12.
 2. Select **Try revised libraries**. The example uses a universal Python wheel and a matching Scala artifact. Manual checks remain.
 3. Choose **Output checks** and compare the changed total with the missing order. Pick **Matching output** to continue.
 4. Select **Review change** and try both roles. This is a simulation using synthetic data. No workspace connection or signup is required.
