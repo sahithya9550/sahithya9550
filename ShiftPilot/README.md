@@ -1,6 +1,6 @@
 # Databricks runtime upgrade checklist
 
-**[Try ShiftPilot AI](https://sahithya-shiftpilot-ai.onrender.com/) · [See the row-count trap](https://sahithya-shiftpilot-ai.onrender.com/?view=compare&case=1) · [Send feedback](mailto:sahithya.mannu@gmail.com?subject=ShiftPilot%20feedback)**
+**[Try ShiftPilot AI](https://sahithya-shiftpilot-ai.onrender.com/) · [See the row-count trap](https://sahithya-shiftpilot-ai.onrender.com/?view=compare&case=1) · [Analyze a job locally](https://sahithya-shiftpilot-ai.onrender.com/analyze.html) · [Spark case studies](https://sahithya-shiftpilot-ai.onrender.com/?view=studies) · [Feedback](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose)**
 
 A team can get the same row count after a migration and still ship the wrong numbers. The interactive sample shows two orders before and after an upgrade. Both rows survive, but order 2 changes from $142 to $140.
 
@@ -40,4 +40,4 @@ A team can get the same row count after a migration and still ship the wrong num
 
 [Email Sahithya](mailto:sahithya.mannu@gmail.com?subject=ShiftPilot%20feedback) with your source and target runtime versions, the hardest part of your upgrade and one check you wish were automatic. Please omit company data, logs, credentials and workspace URLs.
 
-If the checklist helped, [star the portfolio repository](https://github.com/sahithya9550/sahithya9550) to bookmark it. ShiftPilot's application source stays private.
+If the checklist helped, [star ShiftPilot](https://github.com/sahithya9550/ShiftPilot-Community) to bookmark it. ShiftPilot's application source stays private.
