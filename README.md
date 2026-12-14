@@ -8,7 +8,7 @@ I build tools that turn data into something people can use and check. My project
 
 **Two runs. Two rows each. One wrong total.** Can you spot what changed after a Databricks runtime upgrade? Try the interactive demo with sample data, compare Python and Scala dependencies, then review the output before approving the change.
 
-[**Try ShiftPilot AI**](https://sahithya-shiftpilot-ai.onrender.com/) · [Upgrade checklist](https://github.com/sahithya9550/sahithya9550/tree/main/ShiftPilot) · [Analyze a job locally](https://sahithya-shiftpilot-ai.onrender.com/analyze.html) · [Spark case studies](https://sahithya-shiftpilot-ai.onrender.com/?view=studies) · [Feedback](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose) · [★ Star ShiftPilot](https://github.com/sahithya9550/ShiftPilot-Community)
+[**Try ShiftPilot AI**](https://shiftpilot-ai-fsaa.onrender.com/) · [Upgrade checklist](https://github.com/sahithya9550/sahithya9550/tree/main/ShiftPilot) · [Analyze a job locally](https://shiftpilot-ai-fsaa.onrender.com/analyze.html) · [Spark case studies](https://shiftpilot-ai-fsaa.onrender.com/?view=studies) · [Feedback](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose) · [★ Star ShiftPilot](https://github.com/sahithya9550/ShiftPilot-Community)
 
 ## Live projects
 
