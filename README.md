@@ -4,6 +4,12 @@
 
 I build tools that turn data into something people can use and check. My projects cover AI answer evaluation, vehicle telemetry, document retrieval, and education. I earned my M.S. in Computer Science from Stevens Institute of Technology.
 
+## Featured project · ShiftPilot AI
+
+**Two runs. Two rows each. One wrong total.** Can you spot what changed after a Databricks runtime upgrade? Try the interactive demo with sample data, compare Python and Scala dependencies, then review the output before approving the change.
+
+[**Try ShiftPilot AI**](https://sahithya-shiftpilot-ai.onrender.com/) · [Upgrade checklist](https://github.com/sahithya9550/sahithya9550/tree/main/ShiftPilot) · [Share feedback](mailto:sahithya.mannu@gmail.com?subject=ShiftPilot%20feedback)
+
 ## Live projects
 
 | Project | What to try | Open |
