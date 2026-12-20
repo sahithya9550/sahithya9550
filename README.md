@@ -12,7 +12,7 @@ I build tools that turn data into something people can use and check. My project
 
 ## Tools you can run
 
-- [Developer tools and FieldState](dev-tools/README.md): three npm-installable CLIs plus two zero-dependency libraries, FieldState and DeadlineReceipt.
+- [Seven developer packages](dev-tools/README.md): separately installable JavaScript and Python tools with examples, tests, and Apache-2.0 licenses.
 - [Databricks Upgrade Regression Kit](https://github.com/sahithya9550/ShiftPilot-Community/tree/main/regression-kit): find a changed order even when both runs have the same row count. Includes a notebook, synthetic CSVs, and a staging checklist.
 - [TrustLens evaluation example](https://github.com/sahithya9550/ai-trustlens/tree/main/examples): run three sample answers to see why a low wording-risk score does not verify a claim.
 

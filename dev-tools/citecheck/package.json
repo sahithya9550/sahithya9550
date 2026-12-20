@@ -1,0 +1,43 @@
+{
+  "name": "@sahithya9550/citecheck",
+  "version": "0.1.0",
+  "description": "Fail-closed exact RAG citation verification against current trusted source revisions.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "rag",
+    "citations",
+    "verification",
+    "llm",
+    "grounding"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahithya9550/sahithya9550.git",
+    "directory": "dev-tools/citecheck"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,33 +1,40 @@
-# Developer Tools
+# Developer package catalog
 
-Three small, independent Node.js command-line tools that explain common development and CI problems. They run locally, don't require an account, and don't post or change your project's files.
+Seven independent packages with separate installation files, documentation, and Apache-2.0 licenses. The list below is in recommended launch order.
 
-| Tool | What it explains | Quickstart |
-|---|---|---|
-| **EnvTrace** | Which input supplied a Docker Compose variable, and whether a higher-priority setting left it blank. It omits values. | [Docs and example](envtrace/README.md) |
-| **CacheWhy** | What changed between two Turborepo runs and what the supplied evidence can say about a cache miss. | [Docs and example](cachewhy/README.md) |
-| **Lockfile Brief** | What changed between two lockfiles, and which changes can or cannot be tied to a dependency path. | [Docs and example](lockfile-brief/README.md) |
+| # | Package | Purpose | Public download | Intended registry |
+| ---: | --- | --- | --- | --- |
+| 1 | [DeadlineReceipt](deadline-receipt/README.md) · [License](deadline-receipt/LICENSE) | One deadline and timing receipt for a multi-step async operation. | [npm tarball](releases/sahithya9550-deadline-receipt-0.1.0.tgz) | npm |
+| 2 | [CiteCheck](citecheck/README.md) · [License](citecheck/LICENSE) | Check exact AI quotes against the current version of the cited source. | [npm tarball](releases/sahithya9550-citecheck-0.1.0.tgz) | npm |
+| 3 | [FieldState](fieldstate/README.md) · [License](fieldstate/LICENSE) | Distinguish missing, blank, null, and present fields without returning their values. | [npm tarball](releases/sahithya9550-fieldstate-0.1.0.tgz) | npm |
+| 4 | [EnvTrace](envtrace/README.md) · [License](envtrace/LICENSE) | Trace Docker Compose environment overrides without printing values. | [npm tarball](releases/sahithya9550-envtrace-0.1.0.tgz) | npm |
+| 5 | [CacheWhy](cachewhy/README.md) · [License](cachewhy/LICENSE) | Explain what changed between two cache runs, without guessing the cause. | [npm tarball](releases/sahithya9550-cachewhy-0.1.0.tgz) | npm |
+| 6 | [Lockfile Brief](lockfile-brief/README.md) · [License](lockfile-brief/LICENSE) | Separate requested, downstream, and unexplained lockfile changes. | [npm tarball](releases/sahithya9550-lockfile-brief-0.1.0.tgz) | npm |
+| 7 | [RetireCheck](retirecheck/README.md) · [License](retirecheck/LICENSE) | Run a test with and without a workaround to see whether it is ready for review. | [Python wheel](releases/retirecheck_preview-0.1.0-py3-none-any.whl) · [source archive](releases/retirecheck_preview-0.1.0.tar.gz) | PyPI |
 
-## Reusable libraries
+## Install from the public GitHub files
 
-**[FieldState](fieldstate/README.md)** gives JavaScript and TypeScript code fixed field statuses such as missing, blank, and present, without returning field values. Use it in config loaders, diagnostics, and forms. It has no runtime dependencies.
+These packages are **not yet listed in the npm registry or PyPI**. The commands below install the public, versioned GitHub artifacts directly. No account is needed to download them. Select only the packages you need.
 
-**[DeadlineReceipt](deadline-receipt/README.md)** shares one timeout across async steps and returns a compact timing receipt. Use it in API clients, retries, and fallback paths without adding runtime dependencies.
-
-## Install with npm
-
-These versioned packages are hosted here on public GitHub, **not listed in the npm registry**. Use the full URLs (put them in quotes in a shell when needed):
+### JavaScript
 
 ~~~sh
+npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-deadline-receipt-0.1.0.tgz
+npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-citecheck-0.1.0.tgz
+npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-fieldstate-0.1.0.tgz
 npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-envtrace-0.1.0.tgz
 npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-cachewhy-0.1.0.tgz
 npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-lockfile-brief-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-fieldstate-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-deadline-receipt-0.1.0.tgz
 ~~~
 
-Install only the tool you need. Then run `npm exec -- envtrace --help`, `npm exec -- cachewhy --help`, or `npm exec -- lockfile-brief --help`.
+### Python
 
-## Report an issue
+~~~sh
+python -m pip install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/retirecheck_preview-0.1.0-py3-none-any.whl
+~~~
 
-Include the tool version, your Node.js version, and the smallest synthetic example that reproduces the difference. Never attach real environment files, cache credentials, internal logs, or private registry URLs. See each tool's README for supported formats and known limits. Tools are released under Apache-2.0; bundled or separately installed dependencies retain their own licenses.
+The [SHA-256 checksums](releases/SHA256SUMS) cover each downloadable artifact. Check each package's README for supported runtimes, examples, and known limits.
+
+## Feedback
+
+For a reproducible issue, include the package name, version, runtime, and a synthetic sample. Don't include credentials, private source documents, real environment values, or internal logs.

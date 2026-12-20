@@ -1,0 +1,8 @@
+{
+  "name": "node export contract",
+  "command": [
+    "node",
+    "node-check.js",
+    "fixed"
+  ]
+}

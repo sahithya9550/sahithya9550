@@ -1,0 +1,8 @@
+{
+  "name": "python export contract",
+  "command": [
+    "python3",
+    "python-check.py",
+    "old"
+  ]
+}

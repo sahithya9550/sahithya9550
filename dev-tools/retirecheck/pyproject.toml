@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retirecheck-preview"
+version = "0.1.0"
+description = "Detect when a temporary software workaround may be ready for review"
+readme = "README.md"
+keywords = ["testing", "workarounds", "continuous-integration", "cli"]
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/sahithya9550/sahithya9550/tree/main/dev-tools/retirecheck"
+Issues = "https://github.com/sahithya9550/sahithya9550/issues"
+
+[project.scripts]
+retirecheck = "retirecheck:main"
+
+[tool.setuptools]
+py-modules = ["retirecheck"]
