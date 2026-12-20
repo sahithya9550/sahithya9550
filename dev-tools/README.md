@@ -8,9 +8,11 @@ Three small, independent Node.js command-line tools that explain common developm
 | **CacheWhy** | What changed between two Turborepo runs and what the supplied evidence can say about a cache miss. | [Docs and example](cachewhy/README.md) |
 | **Lockfile Brief** | What changed between two lockfiles, and which changes can or cannot be tied to a dependency path. | [Docs and example](lockfile-brief/README.md) |
 
-## Reusable library
+## Reusable libraries
 
 **[FieldState](fieldstate/README.md)** gives JavaScript and TypeScript code fixed field statuses such as missing, blank, and present, without returning field values. Use it in config loaders, diagnostics, and forms. It has no runtime dependencies.
+
+**[DeadlineReceipt](deadline-receipt/README.md)** shares one timeout across async steps and returns a compact timing receipt. Use it in API clients, retries, and fallback paths without adding runtime dependencies.
 
 ## Install with npm
 
@@ -21,6 +23,7 @@ npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev
 npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-cachewhy-0.1.0.tgz
 npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-lockfile-brief-0.1.0.tgz
 npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-fieldstate-0.1.0.tgz
+npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-deadline-receipt-0.1.0.tgz
 ~~~
 
 Install only the tool you need. Then run `npm exec -- envtrace --help`, `npm exec -- cachewhy --help`, or `npm exec -- lockfile-brief --help`.

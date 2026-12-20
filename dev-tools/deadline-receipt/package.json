@@ -1,0 +1,39 @@
+{
+  "name": "@sahithya9550/deadline-receipt",
+  "version": "0.1.0",
+  "description": "One deadline for async work, with a timing receipt for each step",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sahithya9550/sahithya9550.git",
+    "directory": "dev-tools/deadline-receipt"
+  },
+  "keywords": [
+    "async",
+    "deadline",
+    "abortsignal",
+    "timing",
+    "typescript"
+  ]
+}
