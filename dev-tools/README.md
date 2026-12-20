@@ -1,40 +1,17 @@
 # Developer package catalog
 
-Seven independent packages with separate installation files, documentation, and Apache-2.0 licenses. The list below is in recommended launch order.
+Seven packages, each in its own public repository with separate documentation, installation files, and an Apache-2.0 license. Listed in recommended launch order.
 
-| # | Package | Purpose | Public download | Intended registry |
+| # | Standalone repository | Purpose | Install and license | Intended registry |
 | ---: | --- | --- | --- | --- |
-| 1 | [DeadlineReceipt](deadline-receipt/README.md) · [License](deadline-receipt/LICENSE) | One deadline and timing receipt for a multi-step async operation. | [npm tarball](releases/sahithya9550-deadline-receipt-0.1.0.tgz) | npm |
-| 2 | [CiteCheck](citecheck/README.md) · [License](citecheck/LICENSE) | Check exact AI quotes against the current version of the cited source. | [npm tarball](releases/sahithya9550-citecheck-0.1.0.tgz) | npm |
-| 3 | [FieldState](fieldstate/README.md) · [License](fieldstate/LICENSE) | Distinguish missing, blank, null, and present fields without returning their values. | [npm tarball](releases/sahithya9550-fieldstate-0.1.0.tgz) | npm |
-| 4 | [EnvTrace](envtrace/README.md) · [License](envtrace/LICENSE) | Trace Docker Compose environment overrides without printing values. | [npm tarball](releases/sahithya9550-envtrace-0.1.0.tgz) | npm |
-| 5 | [CacheWhy](cachewhy/README.md) · [License](cachewhy/LICENSE) | Explain what changed between two cache runs, without guessing the cause. | [npm tarball](releases/sahithya9550-cachewhy-0.1.0.tgz) | npm |
-| 6 | [Lockfile Brief](lockfile-brief/README.md) · [License](lockfile-brief/LICENSE) | Separate requested, downstream, and unexplained lockfile changes. | [npm tarball](releases/sahithya9550-lockfile-brief-0.1.0.tgz) | npm |
-| 7 | [RetireCheck](retirecheck/README.md) · [License](retirecheck/LICENSE) | Run a test with and without a workaround to see whether it is ready for review. | [Python wheel](releases/retirecheck_preview-0.1.0-py3-none-any.whl) · [source archive](releases/retirecheck_preview-0.1.0.tar.gz) | PyPI |
+| 1 | [DeadlineReceipt](https://github.com/sahithya9550/deadline-receipt) | One deadline and timing receipt for a multi-step async operation. | [Install](https://github.com/sahithya9550/deadline-receipt/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/deadline-receipt/blob/main/LICENSE) | npm |
+| 2 | [CiteCheck](https://github.com/sahithya9550/citecheck) | Check exact AI quotes against the current version of the cited source. | [Install](https://github.com/sahithya9550/citecheck/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/citecheck/blob/main/LICENSE) | npm |
+| 3 | [FieldState](https://github.com/sahithya9550/fieldstate-js) | Distinguish missing, blank, null, and present fields without returning their values. | [Install](https://github.com/sahithya9550/fieldstate-js/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/fieldstate-js/blob/main/LICENSE) | npm |
+| 4 | [EnvTrace](https://github.com/sahithya9550/envtrace) | Trace Docker Compose environment overrides without printing values. | [Install](https://github.com/sahithya9550/envtrace/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/envtrace/blob/main/LICENSE) | npm |
+| 5 | [CacheWhy](https://github.com/sahithya9550/cachewhy) | Explain what changed between two cache runs, without guessing the cause. | [Install](https://github.com/sahithya9550/cachewhy/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/cachewhy/blob/main/LICENSE) | npm |
+| 6 | [Lockfile Brief](https://github.com/sahithya9550/lockfile-brief) | Separate requested, downstream, and unexplained lockfile changes. | [Install](https://github.com/sahithya9550/lockfile-brief/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/lockfile-brief/blob/main/LICENSE) | npm |
+| 7 | [RetireCheck](https://github.com/sahithya9550/retirecheck) | Run a test with and without a workaround to see whether it is ready for review. | [Install](https://github.com/sahithya9550/retirecheck/tree/main/releases) · [Apache-2.0](https://github.com/sahithya9550/retirecheck/blob/main/LICENSE) | PyPI |
 
-## Install from the public GitHub files
+The public GitHub artifacts install directly with `npm` or `pip`. They are **not yet listed in the npm registry or PyPI**. Versioned files previously linked from this catalog remain available at their original URLs.
 
-These packages are **not yet listed in the npm registry or PyPI**. The commands below install the public, versioned GitHub artifacts directly. No account is needed to download them. Select only the packages you need.
-
-### JavaScript
-
-~~~sh
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-deadline-receipt-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-citecheck-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-fieldstate-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-envtrace-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-cachewhy-0.1.0.tgz
-npm install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/sahithya9550-lockfile-brief-0.1.0.tgz
-~~~
-
-### Python
-
-~~~sh
-python -m pip install https://raw.githubusercontent.com/sahithya9550/sahithya9550/main/dev-tools/releases/retirecheck_preview-0.1.0-py3-none-any.whl
-~~~
-
-The [SHA-256 checksums](releases/SHA256SUMS) cover each downloadable artifact. Check each package's README for supported runtimes, examples, and known limits.
-
-## Feedback
-
-For a reproducible issue, include the package name, version, runtime, and a synthetic sample. Don't include credentials, private source documents, real environment values, or internal logs.
+Use the relevant repository for feedback. Include your runtime version and a small synthetic example. Never post credentials, private source documents, or internal data.
