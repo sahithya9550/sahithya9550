@@ -10,11 +10,17 @@ I build tools that turn data into something people can use and check. My project
 
 [**Try ShiftPilot AI**](https://shiftpilot-ai-fsaa.onrender.com/) · [Upgrade checklist](https://github.com/sahithya9550/sahithya9550/tree/main/ShiftPilot) · [Analyze a job locally](https://shiftpilot-ai-fsaa.onrender.com/analyze.html) · [Spark case studies](https://shiftpilot-ai-fsaa.onrender.com/?view=studies) · [Feedback](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose) · [★ Star ShiftPilot](https://github.com/sahithya9550/ShiftPilot-Community)
 
+## Tools you can run
+
+- [Databricks Upgrade Regression Kit](https://github.com/sahithya9550/ShiftPilot-Community/tree/main/regression-kit): find a changed order even when both runs have the same row count. Includes a notebook, synthetic CSVs, and a staging checklist.
+- [TrustLens evaluation example](https://github.com/sahithya9550/ai-trustlens/tree/main/examples): run three sample answers to see why a low wording-risk score does not verify a claim.
+
 ## Live projects
 
 | Project | What to try | Open |
 | --- | --- | --- |
 | **AI TrustLens** | Compare risk signals in two AI-generated answers. | [Live demo](https://sahithya-ai-trustlens.onrender.com/) · [Code](https://github.com/sahithya9550/ai-trustlens) |
+| **Market Mono** | Explore price and sentiment in 3D, then see which headlines explain a score. | [Live demo](https://sahithya-market-mono.onrender.com/) · [Code](https://github.com/sahithya9550/Market-Mono) |
 | **AutoMind** | Compare a car purchase, loan, lease, or sale against your budget. | [Live demo](https://sahithya-automind.onrender.com/) · [Code](https://github.com/sahithya9550/automind-ai-diagnostics) |
 | **MedAgent** | Find a mutual appointment slot and create an RSVP-enabled calendar invitation. | [Live demo](https://sahithya-medagent.onrender.com/) · [Code](https://github.com/sahithya9550/medagent-ai-clinical-copilot) |
 | **RankSphere** | Take a five-question practice set that adapts after each response. | [Live demo](https://sahithya-ranksphere.onrender.com/) |
