@@ -1,0 +1,39 @@
+{
+  "name": "@sahithya9550/fieldstate",
+  "version": "0.1.0",
+  "description": "Check field presence and type without returning raw values",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sahithya9550/sahithya9550.git",
+    "directory": "dev-tools/fieldstate"
+  },
+  "keywords": [
+    "object",
+    "field",
+    "state",
+    "diagnostics",
+    "typescript"
+  ]
+}
