@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "taskId": "app#lint",
+      "hash": "ccc",
+      "inputs": {},
+      "cache": {
+        "status": "MISS"
+      }
+    },
+    {
+      "taskId": "app#build",
+      "hash": "bbb",
+      "inputs": {
+        "src/index.js": "222"
+      },
+      "cache": {
+        "status": "MISS"
+      }
+    }
+  ]
+}

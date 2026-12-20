@@ -1,0 +1,12 @@
+{
+  "name": "example-app",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {"name":"example-app","version":"1.0.0","dependencies":{"example-tool":"^2.0.0","other-tool":"^1.0.0"}},
+    "node_modules/example-tool": {"version":"2.0.0","dependencies":{"nested-util":"^2.0.0"}},
+    "node_modules/nested-util": {"version":"2.0.0"},
+    "node_modules/other-tool": {"version":"1.0.1"}
+  }
+}

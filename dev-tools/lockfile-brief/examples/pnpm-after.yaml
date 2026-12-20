@@ -1,0 +1,20 @@
+lockfileVersion: '9.0'
+importers:
+  .:
+    dependencies:
+      example-tool:
+        specifier: ^2.0.0
+        version: 2.0.0
+      other-tool:
+        specifier: ^1.0.0
+        version: 1.0.1
+packages:
+  example-tool@2.0.0: {}
+  nested-util@2.0.0: {}
+  other-tool@1.0.1: {}
+snapshots:
+  example-tool@2.0.0:
+    dependencies:
+      nested-util: 2.0.0
+  nested-util@2.0.0: {}
+  other-tool@1.0.1: {}

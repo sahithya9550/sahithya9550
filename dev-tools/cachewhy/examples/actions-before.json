@@ -1,0 +1,6 @@
+{
+  "key": "demo-a",
+  "version": "v1",
+  "scope": "refs/heads/main",
+  "outcome": "exact-hit"
+}

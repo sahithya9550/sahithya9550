@@ -1,0 +1,6 @@
+services:
+  web:
+    image: alpine
+    env_file: demo.env
+    environment:
+      ENVTRACE_DEMO_SETTING: "${ENVTRACE_DEMO_INPUT}"

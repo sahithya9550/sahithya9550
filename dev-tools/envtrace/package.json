@@ -1,0 +1,15 @@
+{
+  "name": "@sahithya9550/envtrace",
+  "version": "0.1.0",
+  "description": "Explain Docker Compose environment variable sources without printing values",
+  "type": "module",
+  "bin": {"envtrace": "./bin/envtrace.js"},
+  "exports": "./src/index.js",
+  "files": ["bin", "src", "examples", "README.md", "LICENSE"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test"},
+  "license": "Apache-2.0",
+  "repository": {"type":"git","url":"https://github.com/sahithya9550/sahithya9550.git","directory":"dev-tools/envtrace"},
+  "keywords": ["docker-compose", "environment-variables", "configuration", "diagnostics"],
+  "dependencies": {"yaml":"2.9.1"}
+}

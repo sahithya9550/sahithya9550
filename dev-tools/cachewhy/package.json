@@ -1,0 +1,39 @@
+{
+  "name": "@sahithya9550/cachewhy",
+  "version": "0.1.0",
+  "description": "Explain CI cache misses from local Turborepo run summaries and GitHub Actions evidence without printing keys or values.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": "./lib.mjs",
+  "bin": {
+    "cachewhy": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "turborepo",
+    "github-actions",
+    "cache",
+    "ci",
+    "diagnostics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahithya9550/sahithya9550.git",
+    "directory": "dev-tools/cachewhy"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

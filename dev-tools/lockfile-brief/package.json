@@ -1,0 +1,19 @@
+{
+  "name": "@sahithya9550/lockfile-brief",
+  "version": "0.1.0",
+  "description": "Turn npm and pnpm lockfile diffs into a read-only package review.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "lockfile-brief": "bin/lockfile-brief.js" },
+  "exports": "./index.js",
+  "dependencies": { "yaml": "2.9.1" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin/", "index.js", "examples/", "README.md", "LICENSE"],
+  "keywords": ["lockfile", "npm", "pnpm", "dependency-review", "developer-tools"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahithya9550/sahithya9550.git",
+    "directory": "dev-tools/lockfile-brief"
+  }
+}
