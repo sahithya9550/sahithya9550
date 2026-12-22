@@ -2,7 +2,29 @@
 
 **AI/ML Data Scientist · Data Engineering**
 
-I build tools that turn data into something people can use and check. My projects cover AI answer evaluation, vehicle telemetry, document retrieval, and education. I earned my M.S. in Computer Science from Stevens Institute of Technology.
+I build reusable developer libraries, AI evaluation tools, and data engineering applications. My focus is making software easier to test, troubleshoot, and use. M.S. in Computer Science, Stevens Institute of Technology.
+
+## Open-source developer packages
+
+Seven independent projects with Apache-2.0 licenses, examples, and tests. Six JavaScript packages are available on npm; the Python CLI is available from GitHub.
+
+| Package | What it solves | Get it |
+| --- | --- | --- |
+| **DeadlineReceipt** | Share one timeout across async steps and see where time went. | [npm](https://www.npmjs.com/package/@sahithya9550/deadline-receipt) · [Source](https://github.com/sahithya9550/deadline-receipt) |
+| **CiteCheck** | Verify exact AI citations against source revisions without another model call. | [npm](https://www.npmjs.com/package/@sahithya9550/citecheck) · [Source](https://github.com/sahithya9550/citecheck) |
+| **FieldState** | Distinguish missing, blank, null and present fields without returning values. | [npm](https://www.npmjs.com/package/@sahithya9550/fieldstate) · [Source](https://github.com/sahithya9550/fieldstate-js) |
+| **EnvTrace** | Explain Docker Compose variable precedence without printing values. | [npm](https://www.npmjs.com/package/@sahithya9550/envtrace) · [Source](https://github.com/sahithya9550/envtrace) |
+| **CacheWhy** | Compare CI cache evidence to explain what changed. | [npm](https://www.npmjs.com/package/@sahithya9550/cachewhy) · [Source](https://github.com/sahithya9550/cachewhy) |
+| **Lockfile Brief** | Review npm and pnpm dependency changes. | [npm](https://www.npmjs.com/package/@sahithya9550/lockfile-brief) · [Source](https://github.com/sahithya9550/lockfile-brief) |
+| **RetireCheck** | Test whether a temporary workaround is ready to remove. | [Python downloads](https://github.com/sahithya9550/retirecheck/tree/main/releases) · [Source](https://github.com/sahithya9550/retirecheck) |
+
+Try a library in your own project:
+
+```sh
+npm install @sahithya9550/deadline-receipt
+```
+
+[Browse the full developer tools catalog](dev-tools/README.md) · Feedback and issue reports are welcome on each repository.
 
 ## Featured project · ShiftPilot AI
 
@@ -12,7 +34,6 @@ I build tools that turn data into something people can use and check. My project
 
 ## Tools you can run
 
-- [Seven developer packages](dev-tools/README.md): separately installable JavaScript and Python tools with examples, tests, and Apache-2.0 licenses.
 - [Databricks Upgrade Regression Kit](https://github.com/sahithya9550/ShiftPilot-Community/tree/main/regression-kit): find a changed order even when both runs have the same row count. Includes a notebook, synthetic CSVs, and a staging checklist.
 - [TrustLens evaluation example](https://github.com/sahithya9550/ai-trustlens/tree/main/examples): run three sample answers to see why a low wording-risk score does not verify a claim.
 
