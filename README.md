@@ -42,7 +42,7 @@ npm install @sahithya9550/deadline-receipt
 | Project | What to try | Open |
 | --- | --- | --- |
 | **ShiftPilot AI** | Compare two Databricks runs and inspect runtime dependency risks before an upgrade. | [Live demo](https://shiftpilot-ai-fsaa.onrender.com/) · [Community and regression kit](https://github.com/sahithya9550/ShiftPilot-Community) |
-| **Point Studio** | Import an editable sketch layout, refine layers, and export a standalone HTML page. | [Live demo](https://pointstudio.decentchutney1.chatgpt.site/) · [Product Hunt](https://www.producthunt.com/products/point-studio) |
+| **Point Studio** | Import an editable sketch layout, refine layers, and export a standalone HTML page. | [Live demo](https://sahithya9550.github.io/point-studio/) · [Code](https://github.com/sahithya9550/point-studio) · [Product Hunt](https://www.producthunt.com/products/point-studio) |
 | **AI TrustLens** | Compare risk signals in two AI-generated answers. | [Live demo](https://sahithya-ai-trustlens.onrender.com/) · [Code](https://github.com/sahithya9550/ai-trustlens) |
 | **Market Mono** | Explore price and sentiment in 3D, then see which headlines explain a score. | [Live demo](https://sahithya-market-mono.onrender.com/) · [Code](https://github.com/sahithya9550/Market-Mono) |
 | **AutoMind** | Compare a car purchase, loan, lease, or sale against your budget. | [Live demo](https://sahithya-automind.onrender.com/) · [Code](https://github.com/sahithya9550/automind-ai-diagnostics) |
