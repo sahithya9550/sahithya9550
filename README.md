@@ -41,6 +41,8 @@ npm install @sahithya9550/deadline-receipt
 
 | Project | What to try | Open |
 | --- | --- | --- |
+| **ShiftPilot AI** | Compare two Databricks runs and inspect runtime dependency risks before an upgrade. | [Live demo](https://shiftpilot-ai-fsaa.onrender.com/) · [Community and regression kit](https://github.com/sahithya9550/ShiftPilot-Community) |
+| **Point Studio** | Import an editable sketch layout, refine layers, and export a standalone HTML page. | [Live demo](https://pointstudio.decentchutney1.chatgpt.site/) · [Product Hunt](https://www.producthunt.com/products/point-studio) |
 | **AI TrustLens** | Compare risk signals in two AI-generated answers. | [Live demo](https://sahithya-ai-trustlens.onrender.com/) · [Code](https://github.com/sahithya9550/ai-trustlens) |
 | **Market Mono** | Explore price and sentiment in 3D, then see which headlines explain a score. | [Live demo](https://sahithya-market-mono.onrender.com/) · [Code](https://github.com/sahithya9550/Market-Mono) |
 | **AutoMind** | Compare a car purchase, loan, lease, or sale against your budget. | [Live demo](https://sahithya-automind.onrender.com/) · [Code](https://github.com/sahithya9550/automind-ai-diagnostics) |
@@ -48,7 +50,11 @@ npm install @sahithya9550/deadline-receipt
 | **RankSphere** | Take a five-question practice set that adapts after each response. | [Live demo](https://sahithya-ranksphere.onrender.com/) |
 | **Rayudu ExamCraft** | Import a JEE paper, take a timed test, and review topic performance. | [Live demo](https://sahithya-examcraft.onrender.com/) · [Code](https://github.com/sahithya9550/examcraft-streamlit) |
 | **Olympiad Bulk Downloader** | Drop files for bulk download or unpack multiple ZIP archives in one step. | [Live demo](https://sahithya-olympiad-downloader.onrender.com/) · [Code](https://github.com/sahithya9550/olympiad_downloader_app) |
-| **R-IIT Bharat Mentors** | Explore coaching programs and open the student studio. | [Live site](https://riit-bharat-mentors-uu3f.onrender.com/) · [Student studio](https://riit-bharat-mentors-uu3f.onrender.com/learn) · [Code](https://github.com/sahithya9550/coaching-platform) |
+| **R-IIT Bharat Mentors** | Explore coaching programs and open the student studio. | [Live site](https://riit-bharat-mentors-uu3f.onrender.com/) · [Student studio](https://riit-bharat-mentors-uu3f.onrender.com/learn) · [Code](https://github.com/sahithya9550/coaching-platform/tree/riit-bharat-launch) |
+| **VoxFrame Studio** (experimental preview) | Explore browser-local movie subtitle and translation workflows; end-to-end validation is in progress. | [Live preview](https://voxframe-studio.onrender.com/) · [Code](https://github.com/sahithya9550/sahithya9550/tree/voxframe-studio/voxframe) |
+| **MerchLens AI** (concept preview) | Explore the original merchandise returns and profit analysis concept. | [Live concept demo](https://returnlens-ai.foundable.app/) |
+
+The current MerchLens merchant application is awaiting its standalone public hosting URL.
 
 ## Companion tools
 
