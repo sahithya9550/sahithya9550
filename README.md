@@ -52,9 +52,8 @@ npm install @sahithya9550/deadline-receipt
 | **Olympiad Bulk Downloader** | Drop files for bulk download or unpack multiple ZIP archives in one step. | [Live demo](https://sahithya-olympiad-downloader.onrender.com/) · [Code](https://github.com/sahithya9550/olympiad_downloader_app) |
 | **R-IIT Bharat Mentors** | Explore coaching programs and open the student studio. | [Live site](https://riit-bharat-mentors-uu3f.onrender.com/) · [Student studio](https://riit-bharat-mentors-uu3f.onrender.com/learn) · [Code](https://github.com/sahithya9550/coaching-platform/tree/riit-bharat-launch) |
 | **VoxFrame Studio** (experimental preview) | Explore browser-local movie subtitle and translation workflows; end-to-end validation is in progress. | [Live preview](https://voxframe-studio.onrender.com/) · [Code](https://github.com/sahithya9550/sahithya9550/tree/voxframe-studio/voxframe) |
-| **MerchLens AI** (concept preview) | Explore the original merchandise returns and profit analysis concept. | [Live concept demo](https://returnlens-ai.foundable.app/) |
+| **MerchLens AI** | Import CSV or JSON, analyze returns and gross profit, test price changes, and download a report locally. | [Live app](https://merchlens-ai.onrender.com/) |
 
-The current MerchLens merchant application is awaiting its standalone public hosting URL.
 
 ## Companion tools
 
