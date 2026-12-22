@@ -6,7 +6,7 @@ I build reusable developer libraries, AI evaluation tools, and data engineering 
 
 ## Open-source developer packages
 
-Seven independent projects with Apache-2.0 licenses, examples, and tests. Six JavaScript packages are available on npm; the Python CLI is available from GitHub.
+Seven independent projects with Apache-2.0 licenses, examples, and tests. Six JavaScript packages are available on npm and [GitHub Packages](https://github.com/sahithya9550?tab=packages); the Python CLI is available from GitHub.
 
 | Package | What it solves | Get it |
 | --- | --- | --- |
